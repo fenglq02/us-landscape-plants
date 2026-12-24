@@ -1,0 +1,66 @@
+{
+  "name": "@yardfern/us-landscape-plants",
+  "version": "1.0.0",
+  "description": "Structured US residential landscape plant dataset (156 species, Schema v2.0) and zero-dependency TypeScript/ESM SDK for USDA hardiness filtering, hydrozone grouping, strict pet-safety screening, spacing geometry, and state invasive checks.",
+  "type": "module",
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "YardFern <hello@yardfern.com> (https://yardfern.com/)",
+  "homepage": "https://yardfern.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fenglq02/us-landscape-plants.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fenglq02/us-landscape-plants/issues"
+  },
+  "keywords": [
+    "landscape",
+    "plants",
+    "usda-hardiness-zone",
+    "horticulture",
+    "hydrozone",
+    "plant-spacing",
+    "pet-safe-plants",
+    "gardening",
+    "dataset",
+    "open-data"
+  ],
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "sideEffects": false,
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./sdk": {
+      "types": "./dist/sdk.d.ts",
+      "import": "./dist/sdk.js"
+    },
+    "./data": {
+      "types": "./dist/data.d.ts",
+      "import": "./dist/data.js"
+    },
+    "./data/plants.json": "./data/plants.json",
+    "./data/sources.json": "./data/sources.json",
+    "./schema": "./schema/plant.public.schema.json",
+    "./schema/plant.public.schema.json": "./schema/plant.public.schema.json"
+  },
+  "files": [
+    "dist",
+    "data/plants.json",
+    "data/sources.json",
+    "schema/plant.public.schema.json",
+    "MANIFEST.json",
+    "README.md",
+    "DATA_DICTIONARY.md",
+    "CHANGELOG.md",
+    "CITATION.cff",
+    "LICENSE",
+    "LICENSE-CODE",
+    "LICENSE-DATA"
+  ]
+}

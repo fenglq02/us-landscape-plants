@@ -1,0 +1,37 @@
+{
+  "title": "US Landscape Plants (USDA Zones 3-11, Hydrozones, Spacing & Pet Safety)",
+  "id": "yardfern/us-landscape-plants",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0"
+    }
+  ],
+  "subtitle": "156 provenance-tracked US residential landscape plant species in JSON, CSV, and normalized SQLite (Schema v2.0)",
+  "keywords": [
+    "botany",
+    "gardening",
+    "horticulture",
+    "plants",
+    "agriculture",
+    "ecology",
+    "united states"
+  ],
+  "resources": [
+    {
+      "path": "data/plants.csv",
+      "description": "Canonical 156-species US landscape plant table (61 columns, explicit NULL markers, JSON-encoded arrays/objects)."
+    },
+    {
+      "path": "data/plants.json",
+      "description": "Canonical JSON Schema 2020-12 structured plant records sorted by id."
+    },
+    {
+      "path": "data/plants.sqlite",
+      "description": "Normalized SQLite database with plants, sources, plant_sources, plant_native_regions, plant_state_findings, and plant_uses tables."
+    },
+    {
+      "path": "data/sources.json",
+      "description": "Verified botanical, university extension, government, and ASPCA source registry."
+    }
+  ]
+}

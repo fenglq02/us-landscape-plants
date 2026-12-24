@@ -1,0 +1,135 @@
+{
+  "packageName": "@yardfern/us-landscape-plants",
+  "packageVersion": "1.0.0",
+  "schemaVersion": "2.0.0",
+  "buildDate": "2026-12-24",
+  "speciesCount": 156,
+  "sourceCount": 285,
+  "canonicalDatasetSha256": "202532d4aeacf47f7412ce990740028b0479ab113ba27374f8a3fbaa0d57a455",
+  "licenses": {
+    "code": "MIT",
+    "data": "CC-BY-4.0"
+  },
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1551,
+      "sha256": "ef364d5f9784e3acfd91d52429433804e94cb0cdb56143062169c4b6f213d134"
+    },
+    {
+      "path": "channels/huggingface/README.md",
+      "bytes": 3040,
+      "sha256": "de04a28df4c141dbb279f58f064bd67dbf93936b9d25fb91629b731cc75c25ad"
+    },
+    {
+      "path": "channels/kaggle/dataset-metadata.json",
+      "bytes": 1154,
+      "sha256": "85ad16275cbee656bc0eb1e4339fb1ac38b28daa185269898ecbfbefe3ee066c"
+    },
+    {
+      "path": "channels/kaggle/OVERVIEW.md",
+      "bytes": 2190,
+      "sha256": "0e13c724d665fcb551463fb703c9e19687c59c8a37b749f9d6f6efcd768a5eb5"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 764,
+      "sha256": "26cf535cc6fe3c18cbb4bc2a9325ceb3427b9a84338c86d9e3d3b9a449315219"
+    },
+    {
+      "path": "DATA_DICTIONARY.md",
+      "bytes": 4797,
+      "sha256": "faf39c5ad7348d7adfbb670ae6b2aebbc054050397f076f901d4a2b82efc8f27"
+    },
+    {
+      "path": "data/plants.csv",
+      "bytes": 322418,
+      "sha256": "bfc8d6a554e639cbb66a4beab784ae8cb92c8c32d0044b96bdb0903d20d97964"
+    },
+    {
+      "path": "data/plants.json",
+      "bytes": 627664,
+      "sha256": "202532d4aeacf47f7412ce990740028b0479ab113ba27374f8a3fbaa0d57a455"
+    },
+    {
+      "path": "data/plants.sqlite",
+      "bytes": 786432,
+      "sha256": "a12d59c724c1b6634599499899613f9de64bb49cb276e8a708196fd25a69ca23"
+    },
+    {
+      "path": "data/sources.json",
+      "bytes": 140278,
+      "sha256": "91df8ff5205dfd8b0570a03d7d8d5a00ac8cb07ec18b590a332558463a2368ee"
+    },
+    {
+      "path": "dist/data.d.ts",
+      "bytes": 505,
+      "sha256": "fe89b8cd6aa1e203ad30dca9e2d0314e7be9a42e6670c5ab01e57187cae05ac8"
+    },
+    {
+      "path": "dist/data.js",
+      "bytes": 691,
+      "sha256": "282380004a4ffb746d507ef3ffafbb5df331cd1ba82926b37e3eb5e472aef4a2"
+    },
+    {
+      "path": "dist/index.d.ts",
+      "bytes": 81,
+      "sha256": "3898cd05ffc4807ffa479f5bb59b0f542bf84af4410cd73efc667e29d6421e8c"
+    },
+    {
+      "path": "dist/index.js",
+      "bytes": 81,
+      "sha256": "3898cd05ffc4807ffa479f5bb59b0f542bf84af4410cd73efc667e29d6421e8c"
+    },
+    {
+      "path": "dist/sdk.d.ts",
+      "bytes": 2776,
+      "sha256": "fc28d226a2a066fc32dc84fe829b5732b303dbb54676b18f560373a40c19118d"
+    },
+    {
+      "path": "dist/sdk.js",
+      "bytes": 12284,
+      "sha256": "0777e592a56800e747634de0b9c090fc411a0bc3f3a0eacc59f639da05c2d734"
+    },
+    {
+      "path": "dist/types.d.ts",
+      "bytes": 8174,
+      "sha256": "59ec9a2ddc86497bd6e7000bd036cee48985721b0c859b555cba6125a6b99171"
+    },
+    {
+      "path": "dist/types.js",
+      "bytes": 11,
+      "sha256": "8e609bb71c20b858c77f0e9f90bb1319db8477b13f9f965f1a1e18524bf50881"
+    },
+    {
+      "path": "LICENSE",
+      "bytes": 1259,
+      "sha256": "a5342800564fdbb79b45bec43b0371a0e8c2cc4a891054b3c7f10e6f5f0516f2"
+    },
+    {
+      "path": "LICENSE-CODE",
+      "bytes": 1065,
+      "sha256": "2a7a91ab738f2f0af3e6bd8c46928d3d63bc2572cd02af0c39812fe856f34921"
+    },
+    {
+      "path": "LICENSE-DATA",
+      "bytes": 1410,
+      "sha256": "166d8e9d7320929947b453ca8416b30ffb7d3162804ccca0600c3a45ba66718f"
+    },
+    {
+      "path": "package.json",
+      "bytes": 1814,
+      "sha256": "1386535aab4b480e5be60dca9b67568f069ccffcd895af1cb8be592440419e8e"
+    },
+    {
+      "path": "README.md",
+      "bytes": 5227,
+      "sha256": "cb36ade6e62e7b52b47e3346ea8f085c1df539f3a8f3ad26a69665f10e3786d3"
+    },
+    {
+      "path": "schema/plant.public.schema.json",
+      "bytes": 22046,
+      "sha256": "8c2a6de19d89737053fff6ba51e5c93c24973e8c8b53056ff02f0d141275e847"
+    }
+  ]
+}

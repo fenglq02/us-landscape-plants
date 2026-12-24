@@ -1,0 +1,1022 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://yardfern.com/schemas/us-landscape-plants.v2.public.schema.json",
+  "title": "US Landscape Plants Public Record (Schema v2.0)",
+  "description": "Public whitelist schema for objective US residential landscape plant records distributed by @yardfern/us-landscape-plants. Excludes third-party photographs, pricing, and private site configuration.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schemaVersion",
+    "id",
+    "identity",
+    "hardiness",
+    "dimensions",
+    "spacing",
+    "petSafety",
+    "ecology",
+    "care",
+    "functional",
+    "unknownReasons",
+    "fieldSources",
+    "reviewMeta"
+  ],
+  "$defs": {
+    "sourceId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 3,
+      "maxLength": 120
+    },
+    "sourceIdArray": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sourceId"
+      },
+      "uniqueItems": true
+    },
+    "nonEmptySourceIdArray": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/sourceId"
+      },
+      "minItems": 1,
+      "uniqueItems": true
+    },
+    "positiveRangeFt": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min",
+        "max"
+      ],
+      "properties": {
+        "min": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 300
+        },
+        "max": {
+          "type": "number",
+          "exclusiveMinimum": 0,
+          "maximum": 300
+        }
+      }
+    },
+    "spacingRangeIn": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "min",
+        "default",
+        "max"
+      ],
+      "properties": {
+        "min": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 600
+        },
+        "default": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 600
+        },
+        "max": {
+          "type": "number",
+          "minimum": 1,
+          "maximum": 600
+        }
+      }
+    },
+    "season": {
+      "type": "string",
+      "enum": [
+        "spring",
+        "summer",
+        "fall",
+        "winter"
+      ]
+    },
+    "usStateCode": {
+      "type": "string",
+      "enum": [
+        "AL",
+        "AK",
+        "AZ",
+        "AR",
+        "CA",
+        "CO",
+        "CT",
+        "DE",
+        "DC",
+        "FL",
+        "GA",
+        "HI",
+        "ID",
+        "IL",
+        "IN",
+        "IA",
+        "KS",
+        "KY",
+        "LA",
+        "ME",
+        "MD",
+        "MA",
+        "MI",
+        "MN",
+        "MS",
+        "MO",
+        "MT",
+        "NE",
+        "NV",
+        "NH",
+        "NJ",
+        "NM",
+        "NY",
+        "NC",
+        "ND",
+        "OH",
+        "OK",
+        "OR",
+        "PA",
+        "RI",
+        "SC",
+        "SD",
+        "TN",
+        "TX",
+        "UT",
+        "VT",
+        "VA",
+        "WA",
+        "WV",
+        "WI",
+        "WY"
+      ]
+    },
+    "usTerritoryCode": {
+      "type": "string",
+      "enum": [
+        "AS",
+        "GU",
+        "MP",
+        "PR",
+        "VI"
+      ]
+    },
+    "stateFinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "status",
+        "scope",
+        "sourceId",
+        "effectiveDate"
+      ],
+      "properties": {
+        "state": {
+          "$ref": "#/$defs/usStateCode"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "listed-invasive",
+            "restricted",
+            "prohibited"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "sourceId": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "effectiveDate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    },
+    "territoryFinding": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "territory",
+        "status",
+        "scope",
+        "sourceId",
+        "effectiveDate"
+      ],
+      "properties": {
+        "territory": {
+          "$ref": "#/$defs/usTerritoryCode"
+        },
+        "status": {
+          "type": "string",
+          "enum": [
+            "listed-invasive",
+            "restricted",
+            "prohibited"
+          ]
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 240
+        },
+        "sourceId": {
+          "$ref": "#/$defs/sourceId"
+        },
+        "effectiveDate": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        }
+      }
+    },
+    "regionalCareNote": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "condition",
+        "note",
+        "sourceIds"
+      ],
+      "properties": {
+        "condition": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 160
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 500
+        },
+        "sourceIds": {
+          "$ref": "#/$defs/nonEmptySourceIdArray"
+        }
+      }
+    },
+    "unknownReason": {
+      "type": "string",
+      "enum": [
+        "unknown",
+        "not-applicable"
+      ]
+    }
+  },
+  "properties": {
+    "schemaVersion": {
+      "type": "string",
+      "const": "2.0.0"
+    },
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$",
+      "minLength": 2,
+      "maxLength": 80
+    },
+    "identity": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "commonName",
+        "scientificName",
+        "synonyms",
+        "taxonRank",
+        "primaryForm",
+        "edible",
+        "lifeCycle"
+      ],
+      "properties": {
+        "commonName": {
+          "type": "string",
+          "minLength": 2,
+          "maxLength": 120
+        },
+        "scientificName": {
+          "type": "string",
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "synonyms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 3,
+            "maxLength": 160
+          },
+          "uniqueItems": true
+        },
+        "taxonRank": {
+          "type": "string",
+          "enum": [
+            "species",
+            "hybrid",
+            "cultivar",
+            "variety"
+          ]
+        },
+        "primaryForm": {
+          "type": "string",
+          "enum": [
+            "tree",
+            "shrub",
+            "perennial",
+            "grass",
+            "groundcover",
+            "vine",
+            "succulent",
+            "annual"
+          ]
+        },
+        "edible": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "lifeCycle": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "perennial",
+            "annual",
+            "biennial",
+            null
+          ]
+        }
+      }
+    },
+    "hardiness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "minZone",
+        "maxZone",
+        "sun",
+        "water"
+      ],
+      "properties": {
+        "minZone": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 13
+        },
+        "maxZone": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 13
+        },
+        "sun": {
+          "type": "string",
+          "enum": [
+            "Full Sun",
+            "Part Shade",
+            "Full Shade"
+          ]
+        },
+        "water": {
+          "type": "string",
+          "enum": [
+            "Low",
+            "Medium",
+            "High"
+          ]
+        }
+      }
+    },
+    "dimensions": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "heightFt",
+        "spreadFt"
+      ],
+      "properties": {
+        "heightFt": {
+          "$ref": "#/$defs/positiveRangeFt"
+        },
+        "spreadFt": {
+          "$ref": "#/$defs/positiveRangeFt"
+        }
+      }
+    },
+    "spacing": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "basis",
+        "standardIn",
+        "hedgeIn",
+        "screenIn",
+        "exceptionNote",
+        "rootRisk",
+        "minFoundationDistanceFt",
+        "setbackFt"
+      ],
+      "properties": {
+        "basis": {
+          "type": "string",
+          "enum": [
+            "explicit",
+            "spread"
+          ]
+        },
+        "standardIn": {
+          "$ref": "#/$defs/spacingRangeIn"
+        },
+        "hedgeIn": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/spacingRangeIn"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "screenIn": {
+          "anyOf": [
+            {
+              "$ref": "#/$defs/spacingRangeIn"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "exceptionNote": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 10,
+          "maxLength": 400
+        },
+        "rootRisk": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "low",
+            "moderate",
+            "high",
+            null
+          ]
+        },
+        "minFoundationDistanceFt": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "exclusiveMinimum": 0,
+          "maximum": 100
+        },
+        "setbackFt": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "target",
+                "min",
+                "max"
+              ],
+              "properties": {
+                "target": {
+                  "type": "string",
+                  "enum": [
+                    "wall",
+                    "house",
+                    "structure",
+                    "foundation",
+                    "property-line"
+                  ]
+                },
+                "min": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "maximum": 100
+                },
+                "max": {
+                  "type": "number",
+                  "exclusiveMinimum": 0,
+                  "maximum": 100
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "petSafety": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "dogSafe",
+        "catSafe",
+        "toxicitySeverity",
+        "toxicitySource",
+        "reviewStatus",
+        "physicalHazard",
+        "evidenceTaxon",
+        "evidenceScope",
+        "dogNote",
+        "catNote"
+      ],
+      "properties": {
+        "dogSafe": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "catSafe": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "toxicitySeverity": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "none",
+            "mild",
+            "moderate",
+            "severe",
+            null
+          ]
+        },
+        "toxicitySource": {
+          "$ref": "#/$defs/sourceIdArray"
+        },
+        "reviewStatus": {
+          "type": "string",
+          "enum": [
+            "listed",
+            "risk",
+            "unverified"
+          ]
+        },
+        "physicalHazard": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "evidenceTaxon": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 3,
+          "maxLength": 160
+        },
+        "evidenceScope": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "cultivar",
+            "species",
+            "hybrid",
+            "genus",
+            null
+          ]
+        },
+        "dogNote": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 3,
+          "maxLength": 300
+        },
+        "catNote": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 3,
+          "maxLength": 300
+        }
+      }
+    },
+    "ecology": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "nativeRegions",
+        "cultivarNativeRelation",
+        "reviewedStates",
+        "stateFindings",
+        "invasiveInStates",
+        "reviewedTerritories",
+        "territoryFindings",
+        "deerResistant"
+      ],
+      "properties": {
+        "nativeRegions": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "Northeast",
+                  "Midwest",
+                  "South",
+                  "West"
+                ]
+              },
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cultivarNativeRelation": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "native-species",
+            "native-cultivar",
+            "non-native",
+            "hybrid-origin",
+            null
+          ]
+        },
+        "reviewedStates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/usStateCode"
+          },
+          "uniqueItems": true
+        },
+        "stateFindings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/stateFinding"
+          }
+        },
+        "invasiveInStates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/usStateCode"
+          },
+          "uniqueItems": true
+        },
+        "reviewedTerritories": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/usTerritoryCode"
+          },
+          "uniqueItems": true
+        },
+        "territoryFindings": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/territoryFinding"
+          }
+        },
+        "deerResistant": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        }
+      }
+    },
+    "care": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "evergreenType",
+        "bloomSeasons",
+        "bloomColors",
+        "soilTolerances",
+        "pruningWindow",
+        "maintenanceLevel",
+        "regionalCareNotes"
+      ],
+      "properties": {
+        "evergreenType": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "evergreen",
+            "deciduous",
+            "semi-evergreen",
+            null
+          ]
+        },
+        "bloomSeasons": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/season"
+              },
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "bloomColors": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "white",
+                  "yellow",
+                  "orange",
+                  "red",
+                  "pink",
+                  "purple",
+                  "blue",
+                  "green",
+                  "bronze",
+                  "silver"
+                ]
+              },
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "soilTolerances": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "clay",
+                  "sandy",
+                  "alkaline",
+                  "acidic",
+                  "coastal-salt",
+                  "poor-soil",
+                  "moist"
+                ]
+              },
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "pruningWindow": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/season"
+              },
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "maintenanceLevel": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "low",
+            "moderate",
+            "high",
+            null
+          ]
+        },
+        "regionalCareNotes": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/regionalCareNote"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "functional": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "uses",
+        "fastPrivacy",
+        "footTraffic",
+        "edibleParts",
+        "cultivationConstraints"
+      ],
+      "properties": {
+        "uses": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "fruit-tree",
+                  "raised-bed",
+                  "privacy-hedge",
+                  "no-lawn"
+                ]
+              },
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "fastPrivacy": {
+          "type": [
+            "boolean",
+            "null"
+          ]
+        },
+        "footTraffic": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "enum": [
+            "none",
+            "light",
+            "moderate",
+            null
+          ]
+        },
+        "edibleParts": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "string",
+                "enum": [
+                  "fruit",
+                  "leaf",
+                  "flower",
+                  "root",
+                  "seed",
+                  "stem"
+                ]
+              },
+              "uniqueItems": true
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cultivationConstraints": {
+          "anyOf": [
+            {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "pollination",
+                "rootstock",
+                "chillHours",
+                "seasonalPlantingNotes"
+              ],
+              "properties": {
+                "pollination": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 2,
+                  "maxLength": 200
+                },
+                "rootstock": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 2,
+                  "maxLength": 200
+                },
+                "chillHours": {
+                  "anyOf": [
+                    {
+                      "type": "object",
+                      "additionalProperties": false,
+                      "required": [
+                        "min",
+                        "max"
+                      ],
+                      "properties": {
+                        "min": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 3000
+                        },
+                        "max": {
+                          "type": "integer",
+                          "minimum": 0,
+                          "maximum": 3000
+                        }
+                      }
+                    },
+                    {
+                      "type": "null"
+                    }
+                  ]
+                },
+                "seasonalPlantingNotes": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 2,
+                  "maxLength": 400
+                }
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "unknownReasons": {
+      "type": "object",
+      "additionalProperties": {
+        "$ref": "#/$defs/unknownReason"
+      }
+    },
+    "fieldSources": {
+      "type": "object",
+      "required": [
+        "identity.scientificName",
+        "hardiness",
+        "dimensions",
+        "spacing.standardIn"
+      ],
+      "additionalProperties": {
+        "$ref": "#/$defs/nonEmptySourceIdArray"
+      }
+    },
+    "reviewMeta": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "lastReviewed",
+        "auditScope"
+      ],
+      "properties": {
+        "lastReviewed": {
+          "type": "string",
+          "pattern": "^\\d{4}-\\d{2}-\\d{2}$"
+        },
+        "auditScope": {
+          "type": "string",
+          "minLength": 5,
+          "maxLength": 400
+        }
+      }
+    }
+  }
+}

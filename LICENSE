@@ -1,0 +1,25 @@
+US Landscape Plants v1.0.0 — Dual License Notice
+
+Copyright (c) 2026 YardFern (https://yardfern.com/)
+
+This distribution uses separate licenses for software code and structured data:
+
+1. Software & SDK Code (MIT License — see LICENSE-CODE)
+   All TypeScript/JavaScript source code, compiled ESM modules, type definitions,
+   and helper utilities under `dist/` are licensed under the MIT License.
+
+2. Structured Dataset, Compilation & Documentation (CC BY 4.0 — see LICENSE-DATA)
+   The structured plant dataset (`data/plants.json`, `data/plants.csv`,
+   `data/plants.sqlite`), source index (`data/sources.json`), JSON Schema
+   (`schema/plant.public.schema.json`), data dictionary, and original notes are
+   licensed under the Creative Commons Attribution 4.0 International License
+   (https://creativecommons.org/licenses/by/4.0/).
+
+   Suggested attribution:
+   "US Landscape Plants v1.0.0 by YardFern (https://yardfern.com/) · CC BY 4.0"
+
+3. Exclusions & Scope Limits
+   - No exclusive rights are claimed over individual botanical facts.
+   - No rights are granted to third-party trademarks, external reference texts,
+     or third-party photographs. This release contains zero photographs, thumbnails,
+     screenshots, PDFs, or nursery price data.
