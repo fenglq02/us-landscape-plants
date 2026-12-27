@@ -1,6 +1,6 @@
 # Data Dictionary — US Landscape Plants (Schema v2.0.0)
 
-Release Version: `1.0.0` · Records: **156** · Sources: **285**
+Release Version: `1.1.0` · Records: **156** · Sources: **308**
 
 > Planning guidance only. USDA zones do not predict summer heat or local performance. Pet screening covers dogs and cats only. The [ASPCA list](https://www.aspca.org/pet-care/aspca-poison-control/toxic-and-non-toxic-plants) is incomplete. Consult a veterinarian about exposure. Verify identification, edible parts, current state and local restrictions, HOA rules and structural clearances locally. This dataset grants no rights to third-party photographs.
 
@@ -26,8 +26,8 @@ Every extended attribute that has not been independently verified is explicitly 
 | `dimensions` | `heightFt`, `spreadFt` | Positive `{ min, max }` in **feet** |
 | `spacing` | `basis`, `standardIn`, `hedgeIn`, `screenIn`, `exceptionNote`, `rootRisk`, `minFoundationDistanceFt`, `setbackFt` | Spacing ranges in **inches** (`{ min, default, max }`, `1..600`); structural setbacks in **feet** kept strictly separate from spacing geometry |
 | `petSafety` | `dogSafe`, `catSafe`, `toxicitySeverity`, `toxicitySource[]`, `reviewStatus`, `physicalHazard`, `evidenceTaxon`, `evidenceScope`, `dogNote`, `catNote` | `reviewStatus`: `listed \| risk \| unverified`; `toxicitySeverity`: `none \| mild \| moderate \| severe \| null`; `evidenceScope`: `cultivar \| species \| hybrid \| genus \| null` |
-| `ecology` | `nativeRegions[]`, `cultivarNativeRelation`, `reviewedStates[]`, `stateFindings[]`, `invasiveInStates[]`, `reviewedTerritories[]`, `territoryFindings[]`, `deerResistant` | 50 US states + `DC` whitelist; `nativeRegions`: `Northeast \| Midwest \| South \| West`; `stateFindings[].status`: `listed-invasive \| restricted \| prohibited` |
-| `care` | `evergreenType`, `bloomSeasons[]`, `bloomColors[]`, `soilTolerances[]`, `pruningWindow[]`, `maintenanceLevel`, `regionalCareNotes[]` | `evergreenType`: `evergreen \| deciduous \| semi-evergreen`; seasons: `spring \| summer \| fall \| winter` |
+| `ecology` | `nativeRegions[]`, `nativeStates[]`, `cultivarNativeRelation`, `reviewedStates[]`, `stateFindings[]`, `invasiveInStates[]`, `reviewedTerritories[]`, `territoryFindings[]`, `deerResistant` | 50 US states + `DC` whitelist; `nativeRegions`: `Northeast \| Midwest \| South \| West`; `nativeStates`: USDA PLANTS state codes (`[]` for non-native); `stateFindings[].status`: `listed-invasive \| restricted \| prohibited` |
+| `care` | `evergreenType`, `bloomSeasons[]`, `bloomColors[]`, `growthRate`, `yearsToMaturity`, `foliageNote`, `soilTolerances[]`, `pruningWindow[]`, `maintenanceLevel`, `regionalCareNotes[]` | `evergreenType`: `evergreen \| semi-evergreen \| deciduous \| herbaceous`; `growthRate`: `slow \| moderate \| fast`; `yearsToMaturity`: `{ min, max }` years; seasons: `spring \| summer \| fall \| winter` |
 | `functional` | `uses[]`, `fastPrivacy`, `footTraffic`, `edibleParts[]`, `cultivationConstraints` | `uses`: `fruit-tree \| raised-bed \| privacy-hedge \| no-lawn`; `footTraffic`: `none \| light \| moderate`; `cultivationConstraints`: pollination, rootstock, chill hours, seasonal planting notes |
 | Provenance | `unknownReasons`, `fieldSources`, `reviewMeta` | `fieldSources` maps field paths to verified `sourceId[]` entries in `data/sources.json` |
 
@@ -35,7 +35,7 @@ Every extended attribute that has not been independently verified is explicitly 
 
 ## 3. CSV Representation (`data/plants.csv`)
 
-- Format: RFC 4180 UTF-8 CSV (61 columns).
+- Format: RFC 4180 UTF-8 CSV (66 columns).
 - Null encoding: Nullable scalar and JSON cells use the literal token `NULL`.
 - Nested fields: Columns ending in `_json` contain compact JSON values and round-trip losslessly back to `data/plants.json`.
 

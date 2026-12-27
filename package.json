@@ -1,6 +1,6 @@
 {
   "name": "@yardfern/us-landscape-plants",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Structured US residential landscape plant dataset (156 species, Schema v2.0) and zero-dependency TypeScript/ESM SDK for USDA hardiness filtering, hydrozone grouping, strict pet-safety screening, spacing geometry, and state invasive checks.",
   "type": "module",
   "license": "SEE LICENSE IN LICENSE",

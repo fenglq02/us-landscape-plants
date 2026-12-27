@@ -1,8 +1,8 @@
 cff-version: 1.2.0
 message: "If you use this dataset or SDK, please cite it as below."
 title: "US Landscape Plants"
-version: "1.0.0"
-date-released: "2026-12-24"
+version: "1.1.0"
+date-released: "2026-12-27"
 authors:
   - name: "YardFern"
     website: "https://yardfern.com/"
@@ -18,7 +18,7 @@ keywords:
   - "pet safety"
 preferred-citation:
   type: dataset
-  title: "US Landscape Plants v1.0.0"
+  title: "US Landscape Plants v1.1.0"
   authors:
     - name: "YardFern"
   year: 2026

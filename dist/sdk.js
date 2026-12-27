@@ -331,3 +331,50 @@ export function getStateRestrictions(plant, stateCode) {
         findings: findings.map((f) => ({ ...f })),
     };
 }
+/**
+ * Returns true when a plant is documented as native to the given 2-letter US state or DC
+ * according to USDA PLANTS state-level native distribution records.
+ */
+export function isNativeInState(plant, stateCode) {
+    const normalized = String(stateCode ?? '').trim().toUpperCase();
+    if (!US_STATE_CODES.has(normalized))
+        return false;
+    return (plant.ecology?.nativeStates ?? []).includes(normalized);
+}
+/**
+ * Returns true when a plant has a listed-invasive, restricted, or prohibited finding
+ * for the given 2-letter US state or DC.
+ */
+export function isInvasiveInState(plant, stateCode) {
+    const normalized = String(stateCode ?? '').trim().toUpperCase();
+    if (!US_STATE_CODES.has(normalized))
+        return false;
+    if ((plant.ecology?.invasiveInStates ?? []).includes(normalized))
+        return true;
+    return (plant.ecology?.stateFindings ?? []).some((f) => f.state === normalized);
+}
+/**
+ * Filters a plant list to exclude all species listed as invasive, restricted, or prohibited
+ * in the specified 2-letter US state or DC. Preserves original order.
+ */
+export function filterSafeForState(rows, stateCode) {
+    const normalized = String(stateCode ?? '').trim().toUpperCase();
+    if (!US_STATE_CODES.has(normalized))
+        return [...rows];
+    return rows.filter((row) => !isInvasiveInState(row, normalized));
+}
+/**
+ * Returns the recommended minimum foundation clearance distance in feet,
+ * preferring `spacing.minFoundationDistanceFt` and falling back to `spacing.setbackFt.min`.
+ */
+export function getFoundationSetbackFt(plant) {
+    const minDist = plant.spacing?.minFoundationDistanceFt;
+    if (typeof minDist === 'number' && Number.isFinite(minDist) && minDist > 0) {
+        return minDist;
+    }
+    const setbackMin = plant.spacing?.setbackFt?.min;
+    if (typeof setbackMin === 'number' && Number.isFinite(setbackMin) && setbackMin > 0) {
+        return setbackMin;
+    }
+    return null;
+}

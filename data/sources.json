@@ -554,6 +554,30 @@
       "reviewStatus": "verified"
     },
     {
+      "id": "ca-ipc-invasive-list",
+      "organization": "California Invasive Plant Council (Cal-IPC)",
+      "title": "Cal-IPC Invasive Plant Inventory",
+      "url": "https://www.cal-ipc.org/plants/inventory/",
+      "sourceTier": "botanical-garden",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-CA",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "ct-cipwg-invasive-list",
+      "organization": "Connecticut Invasive Plant Working Group (CIPWG / UConn)",
+      "title": "Connecticut Invasive Plant List",
+      "url": "https://cipwg.uconn.edu/invasive_plant_list/",
+      "sourceTier": "university-extension",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-CT",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
       "id": "depts-calamagrostis-xacutiflorakarlfoerster",
       "organization": "Texas Tech University Plant Resources",
       "title": "Texas Tech University Plant Resources Reference (Calamagrostis_xacutifloraKarlFoerster)",
@@ -562,6 +586,18 @@
       "checkedDate": "2026-12-22",
       "taxonScope": "cultivar",
       "geographicScope": "US-TX",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "eddmaps-invasive-distribution",
+      "organization": "Center for Invasive Species and Ecosystem Health (University of Georgia)",
+      "title": "EDDMapS: Early Detection & Distribution Mapping System for Invasive Species",
+      "url": "https://www.eddmaps.org/",
+      "sourceTier": "university-extension",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US",
       "licenseBasis": "facts-only-reference",
       "reviewStatus": "verified"
     },
@@ -602,6 +638,30 @@
       "reviewStatus": "verified"
     },
     {
+      "id": "fl-uf-ifas-assessment",
+      "organization": "University of Florida IFAS Assessment & Florida Invasive Species Council (FISC)",
+      "title": "UF/IFAS Assessment of Non-Native Plants in Florida Natural Areas",
+      "url": "https://assessment.ifas.ufl.edu/",
+      "sourceTier": "university-extension",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-FL",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "ga-eppc-invasive-list",
+      "organization": "Georgia Exotic Pest Plant Council (GA-EPPC)",
+      "title": "List of Non-Native Invasive Plants in Georgia",
+      "url": "https://www.gaeppc.org/list/",
+      "sourceTier": "botanical-garden",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-GA",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
       "id": "gardens-ofeo-sg-2024-0513a",
       "organization": "Smithsonian Gardens",
       "title": "Smithsonian Gardens Reference (ofeo-sg_2024-0513A)",
@@ -610,6 +670,18 @@
       "checkedDate": "2026-12-22",
       "taxonScope": "cultivar",
       "geographicScope": "US",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "hi-hpwra-invasive-list",
+      "organization": "Hawaii Invasive Species Council (DLNR / HPWRA)",
+      "title": "Hawaii Pacific Weed Risk Assessment & DLNR Invasive Plant Profiles",
+      "url": "https://dlnr.hawaii.gov/hisc/info/invasive-species-profiles/",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-HI",
       "licenseBasis": "facts-only-reference",
       "reviewStatus": "verified"
     },
@@ -634,6 +706,30 @@
       "checkedDate": "2026-12-22",
       "taxonScope": "cultivar",
       "geographicScope": "US-WI",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "in-dnr-terrestrial-plant-rule",
+      "organization": "Indiana Department of Natural Resources (DNR)",
+      "title": "Indiana Terrestrial Plant Rule (312 IAC 18-3-25)",
+      "url": "https://www.in.gov/dnr/rules-and-regulations/invasive-species/terrestrial-plant-rule/",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-IN",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "isa-extension-foundation-setbacks",
+      "organization": "International Society of Arboriculture (ISA) & University Cooperative Extensions",
+      "title": "Residential Tree, Shrub & Root Clearance Guidelines Near Foundations and Utilities",
+      "url": "https://www.treesaregood.org/treeowner/plantingatree",
+      "sourceTier": "university-extension",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US",
       "licenseBasis": "facts-only-reference",
       "reviewStatus": "verified"
     },
@@ -818,6 +914,30 @@
       "reviewStatus": "verified"
     },
     {
+      "id": "ma-mipag-invasive-list",
+      "organization": "Massachusetts Department of Agricultural Resources (MDAR) / MIPAG",
+      "title": "Massachusetts Prohibited Plant List",
+      "url": "https://www.mass.gov/info-details/massachusetts-prohibited-plant-list",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-MA",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "md-mda-invasive-list",
+      "organization": "Maryland Department of Agriculture (MDA)",
+      "title": "Maryland Invasive Plants List",
+      "url": "https://mda.maryland.gov/plants-pests/Pages/invasive_plants.aspx",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-MD",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
       "id": "monrovia-blue-glow-agave",
       "organization": "Monrovia Nursery",
       "title": "Commercial Cultivar Specification (blue-glow-agave)",
@@ -900,6 +1020,18 @@
       "geographicScope": "US",
       "licenseBasis": "facts-only-reference",
       "reviewStatus": "needs-cultivar-confirmation"
+    },
+    {
+      "id": "nc-ipc-invasive-list",
+      "organization": "North Carolina Invasive Plant Council (NC-IPC)",
+      "title": "North Carolina Invasive Plants List",
+      "url": "https://nc-ipc.weebly.com/invasive-plants.html",
+      "sourceTier": "botanical-garden",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-NC",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
     },
     {
       "id": "ncsu-abelia-x-grandiflora-kaleidoscope",
@@ -2546,6 +2678,42 @@
       "reviewStatus": "verified"
     },
     {
+      "id": "ny-dec-invasive-plants",
+      "organization": "New York State Department of Environmental Conservation (NYSDEC)",
+      "title": "Prohibited and Regulated Invasive Plants (6 NYCRR Part 575)",
+      "url": "https://dec.ny.gov/nature/invasive-species/prohibited-and-regulated-invasive-plants",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-NY",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "oh-oda-invasive-list",
+      "organization": "Ohio Department of Agriculture (ODA)",
+      "title": "Ohio Invasive Plant Species List (OAC 901:5-30-01)",
+      "url": "https://agri.ohio.gov/divisions/plant-health/invasive-pests/invasive-plants",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-OH",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "or-wa-nwcb-invasive-list",
+      "organization": "Oregon Dept. of Agriculture & Washington State Noxious Weed Control Board",
+      "title": "Pacific Northwest State Noxious & Invasive Weed Lists",
+      "url": "https://www.nwcb.wa.gov/",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-OR,US-WA",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
       "id": "osu-amelanchier-grandiflora-autumn-brilliance",
       "organization": "Oregon State University Landscape Plants & Extension",
       "title": "Oregon State University Plant Reference (amelanchier-grandiflora-autumn-brilliance)",
@@ -2666,6 +2834,18 @@
       "reviewStatus": "verified"
     },
     {
+      "id": "pa-dcnr-invasive-list",
+      "organization": "Pennsylvania Department of Conservation and Natural Resources (DCNR)",
+      "title": "PA DCNR Invasive Plants in Pennsylvania",
+      "url": "https://www.dcnr.pa.gov/Conservation/WildPlants/InvasivePlants/Pages/default.aspx",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-PA",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
       "id": "pa-dcnr-invasives",
       "organization": "Pennsylvania Department of Conservation and Natural Resources",
       "title": "Invasive Plant Fact Sheets",
@@ -2738,6 +2918,18 @@
       "reviewStatus": "verified"
     },
     {
+      "id": "sc-eppc-invasive-list",
+      "organization": "South Carolina Exotic Pest Plant Council (SC-EPPC)",
+      "title": "South Carolina Invasive Plant Pest List",
+      "url": "https://www.se-eppc.org/southcarolina/",
+      "sourceTier": "botanical-garden",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-SC",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
       "id": "site-extension-emerald-blue-phlox",
       "organization": "University of Georgia Cooperative Extension",
       "title": "University of Georgia Cooperative Extension Reference (emerald-blue-phlox)",
@@ -2762,6 +2954,18 @@
       "reviewStatus": "verified"
     },
     {
+      "id": "tn-ipc-invasive-list",
+      "organization": "Tennessee Invasive Plant Council (TN-IPC)",
+      "title": "Invasive Exotic Pest Plants in Tennessee",
+      "url": "https://www.tnipc.org/invasive-plants/",
+      "sourceTier": "botanical-garden",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-TN",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
       "id": "trees-autumn-brilliance-serviceberry-e2-80-8bamelanchier-x-grandiflora",
       "organization": "University of Minnesota Extension",
       "title": "University of Minnesota Extension Reference (autumn-brilliance-serviceberry-%E2%80%8Bamelanchier-x-grandiflora)",
@@ -2782,6 +2986,18 @@
       "checkedDate": "2026-12-22",
       "taxonScope": "cultivar",
       "geographicScope": "US-MN",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "tx-invasives-database",
+      "organization": "Texas Invasive Species Institute / TexasInvasives.org",
+      "title": "TexasInvasives.org Invasive Plant Database",
+      "url": "https://www.texasinvasives.org/plant_database/",
+      "sourceTier": "university-extension",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-TX",
       "licenseBasis": "facts-only-reference",
       "reviewStatus": "verified"
     },
@@ -3338,12 +3554,48 @@
       "reviewStatus": "verified"
     },
     {
+      "id": "us-50-state-invasive-compendium",
+      "organization": "USDA NRCS & State Departments of Agriculture / Invasive Plant Councils",
+      "title": "50-State + DC Official Noxious & Invasive Landscape Plant Review Compendium",
+      "url": "https://plants.usda.gov/home/noxiousInvasiveSearch",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US",
+      "licenseBasis": "us-federal-public-domain",
+      "reviewStatus": "verified"
+    },
+    {
       "id": "usda-2023-phzm",
       "organization": "USDA Agricultural Research Service",
       "title": "2023 USDA Plant Hardiness Zone Map",
       "url": "https://planthardiness.ars.usda.gov/",
       "sourceTier": "government",
       "checkedDate": "2026-12-22",
+      "taxonScope": "catalog",
+      "geographicScope": "US",
+      "licenseBasis": "us-federal-public-domain",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "usda-nisic-invasive-plants",
+      "organization": "USDA National Invasive Species Information Center (NISIC)",
+      "title": "USDA NISIC Terrestrial Invasive Plants & Federal/State Noxious Weed Lists",
+      "url": "https://www.invasivespeciesinfo.gov/terrestrial/plants",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US",
+      "licenseBasis": "us-federal-public-domain",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "usda-plants-database",
+      "organization": "USDA Natural Resources Conservation Service (NRCS)",
+      "title": "USDA PLANTS Database: Native & Introduced US State Distribution Profiles",
+      "url": "https://plants.usda.gov/",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
       "taxonScope": "catalog",
       "geographicScope": "US",
       "licenseBasis": "us-federal-public-domain",
@@ -3374,6 +3626,18 @@
       "reviewStatus": "verified"
     },
     {
+      "id": "va-dcr-invasive-list",
+      "organization": "Virginia Department of Conservation and Recreation (DCR)",
+      "title": "Virginia Invasive Plant Species List",
+      "url": "https://www.dcr.virginia.gov/natural-heritage/invsppdflist",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-VA",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
       "id": "va-dcr-invasives",
       "organization": "Virginia Department of Conservation and Recreation",
       "title": "Virginia Invasive Plant Species List",
@@ -3394,6 +3658,18 @@
       "checkedDate": "2026-12-22",
       "taxonScope": "species",
       "geographicScope": "US-GA",
+      "licenseBasis": "facts-only-reference",
+      "reviewStatus": "verified"
+    },
+    {
+      "id": "wi-dnr-nr40-invasive-list",
+      "organization": "Wisconsin Department of Natural Resources (DNR)",
+      "title": "Wisconsin Invasive Species Rule (Chapter NR 40)",
+      "url": "https://dnr.wisconsin.gov/topic/Invasives/rule",
+      "sourceTier": "government",
+      "checkedDate": "2026-12-27",
+      "taxonScope": "catalog",
+      "geographicScope": "US-WI",
       "licenseBasis": "facts-only-reference",
       "reviewStatus": "verified"
     },

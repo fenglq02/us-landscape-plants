@@ -42,3 +42,23 @@ export declare function calculatePlantSpacing(layout: SpacingLayoutInput): Spaci
  * zero adverse findings (`reviewed-clear`) and states with documented restrictions.
  */
 export declare function getStateRestrictions(plant: Pick<PublicPlantRecord, 'ecology'>, stateCode: string): StateRestrictionResult;
+/**
+ * Returns true when a plant is documented as native to the given 2-letter US state or DC
+ * according to USDA PLANTS state-level native distribution records.
+ */
+export declare function isNativeInState(plant: Pick<PublicPlantRecord, 'ecology'>, stateCode: string): boolean;
+/**
+ * Returns true when a plant has a listed-invasive, restricted, or prohibited finding
+ * for the given 2-letter US state or DC.
+ */
+export declare function isInvasiveInState(plant: Pick<PublicPlantRecord, 'ecology'>, stateCode: string): boolean;
+/**
+ * Filters a plant list to exclude all species listed as invasive, restricted, or prohibited
+ * in the specified 2-letter US state or DC. Preserves original order.
+ */
+export declare function filterSafeForState<T extends Pick<PublicPlantRecord, 'ecology'>>(rows: readonly T[], stateCode: string): T[];
+/**
+ * Returns the recommended minimum foundation clearance distance in feet,
+ * preferring `spacing.minFoundationDistanceFt` and falling back to `spacing.setbackFt.min`.
+ */
+export declare function getFoundationSetbackFt(plant: Pick<PublicPlantRecord, 'spacing'>): number | null;

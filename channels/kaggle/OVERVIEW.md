@@ -1,10 +1,10 @@
-# US Landscape Plants v1.0.0
+# US Landscape Plants v1.1.0
 
 Author: [YardFern](https://yardfern.com/) · License: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) · Schema: `2.0.0`
 
 ## Overview
 
-This dataset provides **156 residential landscape plant species** for US USDA Hardiness Zones 3–11 with **285 verified references** covering hardiness zones, sun exposure, hydrozones, mature dimensions, center-to-center planting spacing vs. structural setbacks, ASPCA pet-safety evidence levels, state invasive checks, four-season traits, and functional uses (privacy hedges, walkable no-lawn groundcovers, compact fruit trees, and raised-bed crops).
+This dataset provides **156 residential landscape plant species** for US USDA Hardiness Zones 3–11 with **308 verified references** covering hardiness zones, sun exposure, hydrozones, mature dimensions, center-to-center planting spacing vs. structural setbacks, ASPCA pet-safety evidence levels, state invasive checks, four-season traits, and functional uses (privacy hedges, walkable no-lawn groundcovers, compact fruit trees, and raised-bed crops).
 
 ## Disclaimer
 

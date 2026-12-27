@@ -23,11 +23,11 @@ configs:
         path: data/plants.csv
 ---
 
-# US Landscape Plants (v1.0.0)
+# US Landscape Plants (v1.1.0)
 
-A structured, provenance-tracked open dataset of **156 US residential landscape plant species** (USDA Hardiness Zones 3–11) backed by **285 verified university extension, USDA, botanical garden, and ASPCA references**.
+A structured, provenance-tracked open dataset of **156 US residential landscape plant species** (USDA Hardiness Zones 3–11) backed by **308 verified university extension, USDA, botanical garden, and ASPCA references**.
 
-**Attribution:** US Landscape Plants v1.0.0 by [YardFern](https://yardfern.com/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+**Attribution:** US Landscape Plants v1.1.0 by [YardFern](https://yardfern.com/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
 
 ## Disclaimer
 
@@ -36,7 +36,7 @@ Planning guidance only. USDA zones do not predict summer heat or local performan
 ## Dataset Structure
 
 - **`data/plants.json`**: Canonical JSON array (156 records, Schema v2.0, sorted by `id`).
-- **`data/plants.csv`**: RFC 4180 tabular dataset (61 columns; explicit `NULL` token for unverified fields; JSON-encoded multi-value columns).
+- **`data/plants.csv`**: RFC 4180 tabular dataset (66 columns; explicit `NULL` token for unverified fields; JSON-encoded multi-value columns).
 - **`data/plants.sqlite`**: Normalized SQLite database with relational tables for sources, native regions, state findings, and functional uses.
 - **`data/sources.json`**: Verified provenance registry referenced by every `fieldSources` entry.
 - **`schema/plant.public.schema.json`**: Strict JSON Schema 2020-12 contract.

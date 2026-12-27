@@ -1,8 +1,8 @@
 # US Landscape Plants (`@yardfern/us-landscape-plants`)
 
-Structured open dataset (**156 US residential landscape species**, Schema v2.0, **285 verified sources**) and zero-dependency TypeScript/ESM SDK for USDA Plant Hardiness Zone filtering, hydrozone irrigation grouping, evidence-backed pet screening, planting spacing geometry, and state invasive checks.
+Structured open dataset (**156 US residential landscape species**, Schema v2.0, **308 verified sources**) and zero-dependency TypeScript/ESM SDK for USDA Plant Hardiness Zone filtering, hydrozone irrigation grouping, evidence-backed pet screening, planting spacing geometry, and state invasive checks.
 
-> **Attribution:** US Landscape Plants v1.0.0 by [YardFern](https://yardfern.com/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (dataset) · MIT (SDK code).
+> **Attribution:** US Landscape Plants v1.1.0 by [YardFern](https://yardfern.com/) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) (dataset) · MIT (SDK code).
 
 ---
 
@@ -27,6 +27,10 @@ import {
   getSpacingRecommendation,
   calculatePlantSpacing,
   getStateRestrictions,
+  isNativeInState,
+  isInvasiveInState,
+  filterSafeForState,
+  getFoundationSetbackFt,
 } from '@yardfern/us-landscape-plants';
 
 // 1. Filter plants hardy to USDA Zone 8b (supports "8b" -> 8 or integer 8)
@@ -57,21 +61,24 @@ const layout = calculatePlantSpacing({
 });
 console.log(`Plants needed: ${layout.totalCount} across ${layout.rows} rows`);
 
-// 6. Inspect state invasive review status (never conflates unreviewed with clear)
+// 6. Inspect 50-state invasive review, state-native status & foundation setbacks
+const safeForCa = filterSafeForState(zone8, 'CA');
+const isTxNative = isNativeInState(safeForCa[0], 'TX');
+const minSetbackFt = getFoundationSetbackFt(safeForCa[0]);
 const restriction = getStateRestrictions(petSafeZone8[0], 'CA');
-console.log(restriction.status); // "not-reviewed" | "reviewed-clear" | "listed-invasive" | ...
+console.log({ isTxNative, minSetbackFt, restriction: restriction.status });
 ```
 
 For browser or edge runtimes without filesystem access, import pure functions from `@yardfern/us-landscape-plants/sdk` and JSON data from `@yardfern/us-landscape-plants/data/plants.json`.
 
 ---
 
-## Dataset Summary (v1.0.0 · 156 Species)
+## Dataset Summary (v1.1.0 · 156 Species)
 
 | Dimension | Breakdown |
 |---|---|
 | Total Species | **156** residential landscape entries (USDA Zones 3–11 coverage) |
-| Verified Sources | **285** university extension, USDA/government, botanical garden, and ASPCA references |
+| Verified Sources | **308** university extension, USDA/government, botanical garden, and ASPCA references |
 | Sun Exposure | Full Sun: **103** · Part Shade: **40** · Full Shade: **13** |
 | Water / Hydrozones | Low (`low`): **85** · Medium (`moderate`): **64** · High (`high`): **7** |
 | Pet Safety Audit | Species/Cultivar Listed Non-Toxic: **22** · Genus-Only Listed: **3** · Known Risk: **21** · Unverified (`null`): **110** |

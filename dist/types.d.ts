@@ -14,7 +14,8 @@ export type EvidenceScope = 'cultivar' | 'species' | 'hybrid' | 'genus';
 export type NativeRegion = 'Northeast' | 'Midwest' | 'South' | 'West';
 export type CultivarNativeRelation = 'native-species' | 'native-cultivar' | 'non-native' | 'hybrid-origin';
 export type StateFindingStatus = 'listed-invasive' | 'restricted' | 'prohibited';
-export type EvergreenType = 'evergreen' | 'deciduous' | 'semi-evergreen';
+export type EvergreenType = 'evergreen' | 'semi-evergreen' | 'deciduous' | 'herbaceous';
+export type GrowthRate = 'slow' | 'moderate' | 'fast';
 export type Season = 'spring' | 'summer' | 'fall' | 'winter';
 export type BloomColor = 'white' | 'yellow' | 'orange' | 'red' | 'pink' | 'purple' | 'blue' | 'green' | 'bronze' | 'silver';
 export type SoilTolerance = 'clay' | 'sandy' | 'alkaline' | 'acidic' | 'coastal-salt' | 'poor-soil' | 'moist';
@@ -107,6 +108,7 @@ export interface PublicPlantRecord {
     };
     ecology: {
         nativeRegions: NativeRegion[] | null;
+        nativeStates: string[];
         cultivarNativeRelation: CultivarNativeRelation | null;
         reviewedStates: string[];
         stateFindings: StateFinding[];
@@ -116,9 +118,12 @@ export interface PublicPlantRecord {
         deerResistant: boolean | null;
     };
     care: {
-        evergreenType: EvergreenType | null;
-        bloomSeasons: Season[] | null;
-        bloomColors: BloomColor[] | null;
+        evergreenType: EvergreenType;
+        bloomSeasons: Season[];
+        bloomColors: BloomColor[];
+        growthRate: GrowthRate;
+        yearsToMaturity: NumericRange;
+        foliageNote: string;
         soilTolerances: SoilTolerance[] | null;
         pruningWindow: Season[] | null;
         maintenanceLevel: MaintenanceLevel | null;

@@ -19,7 +19,7 @@
   "resources": [
     {
       "path": "data/plants.csv",
-      "description": "Canonical 156-species US landscape plant table (61 columns, explicit NULL markers, JSON-encoded arrays/objects)."
+      "description": "Canonical 156-species US landscape plant table (66 columns, explicit NULL markers, JSON-encoded arrays/objects)."
     },
     {
       "path": "data/plants.json",

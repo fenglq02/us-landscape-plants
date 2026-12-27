@@ -626,6 +626,7 @@
       "additionalProperties": false,
       "required": [
         "nativeRegions",
+        "nativeStates",
         "cultivarNativeRelation",
         "reviewedStates",
         "stateFindings",
@@ -654,6 +655,13 @@
               "type": "null"
             }
           ]
+        },
+        "nativeStates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/usStateCode"
+          },
+          "uniqueItems": true
         },
         "cultivarNativeRelation": {
           "type": [
@@ -716,6 +724,9 @@
         "evergreenType",
         "bloomSeasons",
         "bloomColors",
+        "growthRate",
+        "yearsToMaturity",
+        "foliageNote",
         "soilTolerances",
         "pruningWindow",
         "maintenanceLevel",
@@ -723,56 +734,72 @@
       ],
       "properties": {
         "evergreenType": {
-          "type": [
-            "string",
-            "null"
-          ],
+          "type": "string",
           "enum": [
             "evergreen",
-            "deciduous",
             "semi-evergreen",
-            null
+            "deciduous",
+            "herbaceous"
           ]
         },
         "bloomSeasons": {
-          "anyOf": [
-            {
-              "type": "array",
-              "items": {
-                "$ref": "#/$defs/season"
-              },
-              "uniqueItems": true
-            },
-            {
-              "type": "null"
-            }
-          ]
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/season"
+          },
+          "uniqueItems": true
         },
         "bloomColors": {
-          "anyOf": [
-            {
-              "type": "array",
-              "items": {
-                "type": "string",
-                "enum": [
-                  "white",
-                  "yellow",
-                  "orange",
-                  "red",
-                  "pink",
-                  "purple",
-                  "blue",
-                  "green",
-                  "bronze",
-                  "silver"
-                ]
-              },
-              "uniqueItems": true
-            },
-            {
-              "type": "null"
-            }
+          "type": "array",
+          "items": {
+            "type": "string",
+            "enum": [
+              "white",
+              "yellow",
+              "orange",
+              "red",
+              "pink",
+              "purple",
+              "blue",
+              "green",
+              "bronze",
+              "silver"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "growthRate": {
+          "type": "string",
+          "enum": [
+            "slow",
+            "moderate",
+            "fast"
           ]
+        },
+        "yearsToMaturity": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "min",
+            "max"
+          ],
+          "properties": {
+            "min": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 50
+            },
+            "max": {
+              "type": "number",
+              "minimum": 1,
+              "maximum": 80
+            }
+          }
+        },
+        "foliageNote": {
+          "type": "string",
+          "minLength": 4,
+          "maxLength": 140
         },
         "soilTolerances": {
           "anyOf": [

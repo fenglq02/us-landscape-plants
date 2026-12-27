@@ -1,11 +1,11 @@
 {
   "packageName": "@yardfern/us-landscape-plants",
-  "packageVersion": "1.0.0",
+  "packageVersion": "1.1.0",
   "schemaVersion": "2.0.0",
-  "buildDate": "2026-12-24",
+  "buildDate": "2026-12-27",
   "speciesCount": 156,
-  "sourceCount": 285,
-  "canonicalDatasetSha256": "202532d4aeacf47f7412ce990740028b0479ab113ba27374f8a3fbaa0d57a455",
+  "sourceCount": 308,
+  "canonicalDatasetSha256": "e06f7a93667ffdd2925cae4eb47e4669d655919eb9fec0ca34b8678abcb495c1",
   "licenses": {
     "code": "MIT",
     "data": "CC-BY-4.0"
@@ -13,53 +13,53 @@
   "files": [
     {
       "path": "CHANGELOG.md",
-      "bytes": 1551,
-      "sha256": "ef364d5f9784e3acfd91d52429433804e94cb0cdb56143062169c4b6f213d134"
+      "bytes": 1820,
+      "sha256": "32dd39ddc1e4b979bb36675f836856f21966c9163f5c00cb2f079e697b4aa42b"
     },
     {
       "path": "channels/huggingface/README.md",
       "bytes": 3040,
-      "sha256": "de04a28df4c141dbb279f58f064bd67dbf93936b9d25fb91629b731cc75c25ad"
+      "sha256": "c3cdb78c022ab0388655ed79699cee407294d9791310b425b16696856b6d0ce5"
     },
     {
       "path": "channels/kaggle/dataset-metadata.json",
       "bytes": 1154,
-      "sha256": "85ad16275cbee656bc0eb1e4339fb1ac38b28daa185269898ecbfbefe3ee066c"
+      "sha256": "aa34f156c600cbec8cdc0351a822a3b014bd35b5947f836f38e59567b7a8258f"
     },
     {
       "path": "channels/kaggle/OVERVIEW.md",
       "bytes": 2190,
-      "sha256": "0e13c724d665fcb551463fb703c9e19687c59c8a37b749f9d6f6efcd768a5eb5"
+      "sha256": "15fe55c3e45a46380defe07636485d1b308afab7434c521a3d594db8592f3404"
     },
     {
       "path": "CITATION.cff",
       "bytes": 764,
-      "sha256": "26cf535cc6fe3c18cbb4bc2a9325ceb3427b9a84338c86d9e3d3b9a449315219"
+      "sha256": "df6e359fd9b870a6c44b133d32e1c18ce32ffe6670192525882009a475502413"
     },
     {
       "path": "DATA_DICTIONARY.md",
-      "bytes": 4797,
-      "sha256": "faf39c5ad7348d7adfbb670ae6b2aebbc054050397f076f901d4a2b82efc8f27"
+      "bytes": 5023,
+      "sha256": "d278100193d0119d96134b8ad89acf3c7dea7ac8199a3123ee9d122224b0167d"
     },
     {
       "path": "data/plants.csv",
-      "bytes": 322418,
-      "sha256": "bfc8d6a554e639cbb66a4beab784ae8cb92c8c32d0044b96bdb0903d20d97964"
+      "bytes": 444599,
+      "sha256": "536ed45a0d615c619efa6ecbd500b566f0baa1fad88562e92f8a051d46636c7c"
     },
     {
       "path": "data/plants.json",
-      "bytes": 627664,
-      "sha256": "202532d4aeacf47f7412ce990740028b0479ab113ba27374f8a3fbaa0d57a455"
+      "bytes": 856150,
+      "sha256": "e06f7a93667ffdd2925cae4eb47e4669d655919eb9fec0ca34b8678abcb495c1"
     },
     {
       "path": "data/plants.sqlite",
-      "bytes": 786432,
-      "sha256": "a12d59c724c1b6634599499899613f9de64bb49cb276e8a708196fd25a69ca23"
+      "bytes": 1019904,
+      "sha256": "a49a1890213d9cb78f9980837c73660e6ba89b6818938dfc5c82ae9d8d958ac9"
     },
     {
       "path": "data/sources.json",
-      "bytes": 140278,
-      "sha256": "91df8ff5205dfd8b0570a03d7d8d5a00ac8cb07ec18b590a332558463a2368ee"
+      "bytes": 151492,
+      "sha256": "3b3b40f9199853a2762a458a3a0e905f3c1d193d7672e8cacce2c0f6e2f5fbdb"
     },
     {
       "path": "dist/data.d.ts",
@@ -83,18 +83,18 @@
     },
     {
       "path": "dist/sdk.d.ts",
-      "bytes": 2776,
-      "sha256": "fc28d226a2a066fc32dc84fe829b5732b303dbb54676b18f560373a40c19118d"
+      "bytes": 3892,
+      "sha256": "e9aeb18cae30bad2a114e6f50cd4ed6390a5b80d3fff1b9d2f7ecea5375b2832"
     },
     {
       "path": "dist/sdk.js",
-      "bytes": 12284,
-      "sha256": "0777e592a56800e747634de0b9c090fc411a0bc3f3a0eacc59f639da05c2d734"
+      "bytes": 14232,
+      "sha256": "33fd35703cdf290382a4a6d1722c89ab412f8ffe10fa26f0f052c41850b3d795"
     },
     {
       "path": "dist/types.d.ts",
-      "bytes": 8174,
-      "sha256": "59ec9a2ddc86497bd6e7000bd036cee48985721b0c859b555cba6125a6b99171"
+      "bytes": 8355,
+      "sha256": "856e873451b3c79af669c133f7bea04fd881d4521722c2ae6f76065f38c890c0"
     },
     {
       "path": "dist/types.js",
@@ -104,7 +104,7 @@
     {
       "path": "LICENSE",
       "bytes": 1259,
-      "sha256": "a5342800564fdbb79b45bec43b0371a0e8c2cc4a891054b3c7f10e6f5f0516f2"
+      "sha256": "a8224be3d505afcd84978e2fa8d38b7546f6c7e1d9f6fbaa29580e8dea92bc6f"
     },
     {
       "path": "LICENSE-CODE",
@@ -114,22 +114,22 @@
     {
       "path": "LICENSE-DATA",
       "bytes": 1410,
-      "sha256": "166d8e9d7320929947b453ca8416b30ffb7d3162804ccca0600c3a45ba66718f"
+      "sha256": "8b1f71d7a8e040c80d9ecb47a869d07b96297a63601b2ed42391dc4bbb2b1af0"
     },
     {
       "path": "package.json",
       "bytes": 1814,
-      "sha256": "1386535aab4b480e5be60dca9b67568f069ccffcd895af1cb8be592440419e8e"
+      "sha256": "105054182466b7ebc83a744c19ce6d60505423eba7f623aa885582018adaa4fa"
     },
     {
       "path": "README.md",
-      "bytes": 5227,
-      "sha256": "cb36ade6e62e7b52b47e3346ea8f085c1df539f3a8f3ad26a69665f10e3786d3"
+      "bytes": 5460,
+      "sha256": "344110294a15deb7cae2ddfa4e0717d37f75305fabeff3ed21e6dbe0855eedc4"
     },
     {
       "path": "schema/plant.public.schema.json",
-      "bytes": 22046,
-      "sha256": "8c2a6de19d89737053fff6ba51e5c93c24973e8c8b53056ff02f0d141275e847"
+      "bytes": 22691,
+      "sha256": "a3fd36dac0122087d1e2b3b105aaa9623092b4def704ea94149711df91f2c89d"
     }
   ]
 }
